@@ -1,0 +1,8 @@
+# 本地私有配置模板。复制为同目录下的 application-local.yml 后填写真实值。
+# application-local.yml 已被 .gitignore 忽略，不会进入版本库，也不会被打进远程仓库。
+cryptoquest:
+  ai:
+    maas:
+      endpoint: https://api.deepseek.com
+      api-key: 在此填写 DeepSeek API Key
+      model: deepseek-chat

@@ -10,6 +10,8 @@ spring:
     name: cryptoquest
   profiles:
     active: dev
+    group:
+      dev: local
   jpa:
     hibernate:
       ddl-auto: update

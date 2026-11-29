@@ -13,6 +13,10 @@
 # 身份信息等敏感材料
 /身份信息文档.docx
 
+# 本地密钥配置，任何路径下一律不入库
+**/application-local.yml
+**/.env
+
 # 工具与本地环境
 /.venv/
 /.arts/

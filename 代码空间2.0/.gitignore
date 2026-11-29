@@ -25,8 +25,7 @@ dist/
 .env.*
 !.env.example
 application-local.yml
-# 竞赛交付要求：本地 DeepSeek 配置随项目一并提交
-!backend/src/main/resources/application-local.yml
+# 仅示例模板 application-local.yml.example 入库，真实配置永久忽略
 
 # 工具残留
 .workbuddy/
